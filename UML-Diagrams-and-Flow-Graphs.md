@@ -40,4 +40,5 @@ _Note that the below flow graphs are directly associated with the use case numbe
 ![Search flow](./img/uml/skits/search_flow.png)
 
 7. Users would like to be able to reply to other user’s skits and have the replies show up on their central list.
+
 ![Reply flow](./img/uml/skits/reply_flow.png)
