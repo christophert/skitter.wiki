@@ -22,6 +22,10 @@ Test driven development is the concept of developing the code around tests that 
 
 The tests themselves will be behavioral driven and will require confirmation from all developers working on the project to guarantee that the test tests the intended feature component.
 
+
+As we follow the microservices architecture (described in the above topology) we are segregating servers as much as we possibly can to avoid a single point of failure. Ideally we would have a vpn separating the entire server architecture from the public internet (spare the load balancer). This topology will provide a clean and elegant solution to the development of our Skitter Application.
+
+
 As a developer I would like all of the various infrastructures to be in a state where they are ready to host web applications.
 
 Our infrastructure can be deployed easily through the use of docker. There are a collection of docker containers that are all tied together through a docker-compose file that can be easily launched through a docker commandline. 
